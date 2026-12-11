@@ -1,0 +1,23 @@
+/* Boost by Bizee — type
+ * Helvetica Neue. Sentence case everywhere except small all-caps labels. */
+:root {
+  --font-display: "Helvetica Neue", Helvetica, "Arimo", Arial, sans-serif;
+  --font-body: "Helvetica Neue", Helvetica, "Arimo", Arial, sans-serif;
+
+  --weight-display: 700;   /* Helvetica Neue Bold */
+  --weight-body: 400;      /* Regular */
+  --weight-medium: 500;    /* Medium — small all-caps labels */
+
+  --tracking-display: -0.05em;  /* -50 AE units */
+  --tracking-body: 0em;
+  --tracking-label: 0.04em;     /* +40 AE units, small all-caps only */
+
+  /* role sizes @1080p (px values from the spec) */
+  --size-name: 64px;       /* lower-third name */
+  --size-role: 34px;       /* lower-third role */
+  --size-title: 120px;     /* episode title */
+  --size-label: 28px;      /* section / chapter label, ALL CAPS */
+  --size-subtitle: 40px;   /* subtitle / caption */
+  --leading-tight: 1.0;
+  --leading-body: 1.25;
+}

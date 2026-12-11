@@ -1,0 +1,13 @@
+/* Boost by Bizee — layout & safe areas (1920×1080) */
+:root {
+  --canvas-w: 1920px;
+  --canvas-h: 1080px;
+  --canvas-ratio: 16 / 9;
+
+  --margin: 120px;            /* outer safe margin for all graphics */
+  --lower-third-y: 820px;     /* baseline zone for lower-third name */
+  --logo-bug-h: 64px;         /* persistent Bizee mark height */
+  --title-safe: 90%;          /* keep all text inside inner 90% */
+
+  --rule-weight: 4px;         /* thin orange key line weight @1080p */
+}

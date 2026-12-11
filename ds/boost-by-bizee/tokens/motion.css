@@ -1,0 +1,26 @@
+/* Boost by Bizee — motion
+ * Subtle, eased, asymmetric. In-moves slower than out-moves. Never linear
+ * (except continuous ambient drift). Durations below are the 30fps frame
+ * counts from the spec, converted to ms. */
+:root {
+  /* easing */
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);   /* default IN  */ /* @kind other */
+  --ease-in-soft: cubic-bezier(0.7, 0, 0.84, 0);    /* default OUT */ /* @kind other */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);    /* drift, scale */ /* @kind other */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);    /* neutral */ /* @kind other */
+
+  /* durations */
+  --dur-lt-in: 700ms;       /* lower third IN (18–22f) */ /* @kind other */
+  --dur-lt-out: 470ms;      /* lower third OUT (12–15f) */ /* @kind other */
+  --dur-title-in: 900ms;    /* title card IN (24–30f) */ /* @kind other */
+  --dur-fade: 330ms;        /* quick subtitle fade (8–12f) */ /* @kind other */
+  --dur-wipe: 530ms;        /* transition / wipe (12–20f) */ /* @kind other */
+  --stagger: 130ms;         /* cross-element stagger (3–5f) */ /* @kind other */
+
+  /* distance & scale — keep it small */
+  --rise: 32px;             /* default text rise (range 24–40px) */ /* @kind spacing */
+  --rise-min: 24px; /* @kind spacing */
+  --rise-max: 40px; /* @kind spacing */
+  --scale-start: 0.96;      /* never below 0.90; never scale text past 1.0 */ /* @kind other */
+  --blur-focus: 4px;        /* optional focus-pull (2–6px) → 0 */ /* @kind other */
+}

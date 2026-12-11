@@ -1,0 +1,24 @@
+/* Boost by Bizee — color
+ * One accent only. Everything else is black, white, and footage. */
+:root {
+  /* base palette */
+  --bizee-orange: #FF6800;
+  --ink: #000000;
+  --paper: #FFFFFF;
+  --paper-dim: rgba(255, 255, 255, 0.72);
+  --scrim: rgba(0, 0, 0, 0.55);
+
+  /* orange tints/shades — for hover/press states on the accent ONLY, never large fills */
+  --orange-press: #E85D00;
+  --orange-tint: rgba(255, 104, 0, 0.12);
+
+  /* semantic aliases */
+  --accent: var(--bizee-orange);
+  --text-on-light: var(--ink);
+  --text-on-dark: var(--paper);
+  --text-secondary: var(--paper-dim);
+  --surface-light: var(--paper);
+  --surface-dark: var(--ink);
+  --legibility-scrim: var(--scrim);
+  --rule: var(--bizee-orange);
+}

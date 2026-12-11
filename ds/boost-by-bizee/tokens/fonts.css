@@ -1,0 +1,10 @@
+/* Boost by Bizee — webfonts
+ *
+ * The brand specifies Helvetica Neue (Bold for display, Regular/Medium for body).
+ * No licensed Helvetica Neue files were provided, so the stacks below prefer the
+ * system Helvetica Neue (present on Apple devices) and fall back to Arimo — a
+ * metric-compatible grotesque loaded from Google Fonts so non-Apple consumers
+ * still render near-identical line lengths. Swap in licensed Helvetica Neue files
+ * here when available.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;700&display=swap');
